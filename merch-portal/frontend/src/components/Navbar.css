@@ -1,0 +1,141 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.navbar:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.navbar .logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* Common button style */
+.nav-links button {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+}
+
+.nav-links button:hover {
+  transform: translateY(-2px);
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+/* Action Buttons */
+.login-btn {
+  background-color: #27ae60;
+}
+
+.login-btn:hover {
+  background-color: #1e8449;
+}
+
+.register-btn {
+  background-color: #2980b9;
+}
+
+.register-btn:hover {
+  background-color: #1c5980;
+}
+
+.logout-btn {
+  background-color: #e74c3c;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+.admin-btn {
+  background-color: #f39c12;
+}
+
+.admin-btn:hover {
+  background-color: #d68910;
+}
+
+/* Enhanced visibility buttons */
+.profile-btn {
+  background-color: #3d0d50; /* brighter purple */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.profile-btn:hover {
+  background-color: #8e44ad;
+}
+
+.cart-btn {
+  background-color: #1abc9c; /* brighter teal */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cart-btn:hover {
+  background-color: #16a085;
+}
+
+.bulk-order-btn {
+  background-color: #f1c40f; /* bright yellow */
+  color: #333;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.bulk-order-btn:hover {
+  background-color: #d4ac0d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+}
+
+
+
+
+
